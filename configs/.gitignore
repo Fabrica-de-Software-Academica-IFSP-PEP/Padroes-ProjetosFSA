@@ -1,0 +1,35 @@
+# Segredos: nunca versionar. Publique um .env.example com os nomes das variáveis.
+.env
+.env.*
+!.env.example
+
+# Dependências (reinstaláveis)
+node_modules/
+venv/
+.venv/
+__pycache__/
+vendor/
+
+# Saídas de build
+dist/
+build/
+target/
+out/
+.angular/
+coverage/
+
+# Arquivos enviados pelos usuários em tempo de execução
+uploads/
+
+# Logs e bancos locais
+*.log
+*.sqlite3
+*.db
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
