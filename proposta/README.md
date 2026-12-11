@@ -6,7 +6,7 @@ Nem tudo foi adotado como estava. A tabela mostra o que entrou no guia e por qu�
 
 | Proposta | Situação | No guia |
 |---|---|---|
-| Templates de issue e de Pull Request | Adotada | Modelos em [`configs/.github/`](../configs/.github/) |
+| Template de Pull Request | Adotada | Modelo em [`configs/.github/`](../configs/.github/) |
 | Conventional Commits | Adotada, em português | [Página 2](../02-branches-e-commits.md). Com squash merge, basta o título do Pull Request seguir o padrão. |
 | GitHub Flow com revisão antes do merge | Adotada, com ajuste | [Página 3](../03-pull-request.md). A revisão é feita por outro integrante, não só pelo Scrum Master, para ele não virar gargalo e, em dupla, não revisar o próprio código. |
 | Proteção da `main` pelo GitHub Education | Depende da coordenação | No plano gratuito não há proteção de branch em repositório privado. Até lá, a revisão é regra combinada. |

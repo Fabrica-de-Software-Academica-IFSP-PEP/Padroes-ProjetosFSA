@@ -8,7 +8,6 @@ Copie para a raiz do projeto e ajuste ao que ele usa.
 | [`.gitignore`](.gitignore) | Mantém fora do Git dependências, builds, `.env` e arquivos enviados pelos usuários |
 | [`eslint.config.mjs`](eslint.config.mjs) | ESLint para TypeScript, só com regras que evitam bug |
 | [`.github/pull_request_template.md`](.github/pull_request_template.md) | Modelo que o GitHub abre a cada Pull Request |
-| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) | Formulários para relatar erro e propor melhoria |
 
 A pasta `.github/` vai para a raiz do repositório do projeto, com esse mesmo nome.
 

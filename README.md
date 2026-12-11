@@ -18,7 +18,7 @@ São sete páginas curtas, cerca de 15 minutos no total.
 | [6. Implantação](06-implantacao.md) | O padrão Docker do servidor da Fábrica e a homologação a cada Sprint |
 | [7. Passagem de bastão](07-passagem-de-bastao.md) | O que a equipe deixa para a turma seguinte |
 
-A pasta [`configs/`](configs/) tem arquivos prontos para copiar no projeto: `.editorconfig`, `.gitignore`, ESLint e os modelos de issue e de Pull Request.
+A pasta [`configs/`](configs/) tem arquivos prontos para copiar no projeto: `.editorconfig`, `.gitignore`, ESLint e o modelo de Pull Request.
 
 ## Onde ficam as outras coisas
 
